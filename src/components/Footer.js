@@ -7,7 +7,7 @@ const Footer = () => {
         {pageLinks.map((link) => {
           return (
             <li key={link.id}>
-              <a href={link.href} className="footer-link">
+              <a href={link.href} className="footer-link" rel="noreferrer">
                 {link.text}
               </a>
             </li>
@@ -18,7 +18,12 @@ const Footer = () => {
         {SocialLinks.map((socLink) => {
           return (
             <li key={socLink.id}>
-              <a href={socLink.href} target="_blank" className="footer-icon">
+              <a
+                href={socLink.href}
+                target="_blank"
+                className="footer-icon"
+                rel="noreferrer"
+              >
                 <i className={socLink.icon}></i>
               </a>
             </li>

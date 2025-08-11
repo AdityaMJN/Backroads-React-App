@@ -17,7 +17,7 @@ const NavBar = () => {
           {pageLinks.map((link) => {
             return (
               <li key={link.id}>
-                <a href={link.href} className="nav-link">
+                <a href={link.href} className="nav-link" rel="noreferrer">
                   {link.text}
                 </a>
               </li>
@@ -29,7 +29,12 @@ const NavBar = () => {
           {SocialLinks.map((socLink) => {
             return (
               <li key={socLink.id}>
-                <a href={socLink.href} target="_blank" className="nav-icon">
+                <a
+                  href={socLink.href}
+                  target="_blank"
+                  className="nav-icon"
+                  rel="noreferrer"
+                >
                   <i className={socLink.icon}></i>
                 </a>
               </li>
